@@ -1,0 +1,305 @@
+{
+  "repository": {
+    "name": "3arabi Desktop"
+  },
+  "providers": [
+    {
+      "internalName": "3arabi-desktop-3isk",
+      "name": "3isk",
+      "sourceDir": "providers/3isk",
+      "pluginClass": "io.github.snk016.arabidesktop.p3isk.eishkPlugin",
+      "version": 1,
+      "authors": [
+        "Abodabodd"
+      ],
+      "language": "ar",
+      "tvTypes": [
+        "TvSeries",
+        "Movie"
+      ],
+      "hostDependencies": [],
+      "upstreamModule": "3isk"
+    },
+    {
+      "internalName": "3arabi-desktop-aflaam",
+      "name": "Aflaam",
+      "sourceDir": "providers/aflaam",
+      "pluginClass": "io.github.snk016.arabidesktop.aflaam.aflamPlugin",
+      "version": 1,
+      "authors": [
+        "Abodabodd"
+      ],
+      "language": "ar",
+      "tvTypes": [
+        "TvSeries",
+        "Movie"
+      ],
+      "hostDependencies": [],
+      "upstreamModule": "Aflaam"
+    },
+    {
+      "internalName": "3arabi-desktop-asia2tv-2",
+      "name": "Asia2TV 2",
+      "sourceDir": "providers/asia2tv-2",
+      "pluginClass": "io.github.snk016.arabidesktop.asia2tv_2.Asia2tv",
+      "version": 1,
+      "authors": [
+        "Abodabodd"
+      ],
+      "language": "ar",
+      "tvTypes": [
+        "Movie",
+        "TvSeries",
+        "AsianDrama"
+      ],
+      "hostDependencies": [
+        "org.json:json:20251224"
+      ],
+      "upstreamModule": "Aia2tv 2"
+    },
+    {
+      "internalName": "3arabi-desktop-akwam",
+      "name": "Akwam",
+      "sourceDir": "providers/akwam",
+      "pluginClass": "io.github.snk016.arabidesktop.akwam.AkwamProvider",
+      "version": 1,
+      "authors": [
+        "Abodabodd"
+      ],
+      "language": "ar",
+      "tvTypes": [
+        "TvSeries",
+        "Movie"
+      ],
+      "hostDependencies": [],
+      "upstreamModule": "Akwam"
+    },
+    {
+      "internalName": "3arabi-desktop-alooytv",
+      "name": "AlooyTV",
+      "sourceDir": "providers/alooytv",
+      "pluginClass": "io.github.snk016.arabidesktop.alooytv.alooyPlugin",
+      "version": 1,
+      "authors": [
+        "Abodabodd"
+      ],
+      "language": "ar",
+      "tvTypes": [
+        "TvSeries",
+        "Movie"
+      ],
+      "hostDependencies": [],
+      "upstreamModule": "Alooytv"
+    },
+    {
+      "internalName": "3arabi-desktop-anim3rb",
+      "name": "Anime3rb",
+      "sourceDir": "providers/anim3rb",
+      "pluginClass": "io.github.snk016.arabidesktop.anim3rb.anim3rbPlugin",
+      "version": 1,
+      "authors": [
+        "Abodabodd"
+      ],
+      "language": "ar",
+      "tvTypes": [
+        "TvSeries",
+        "Anime"
+      ],
+      "hostDependencies": [],
+      "upstreamModule": "Anim3rb"
+    },
+    {
+      "internalName": "3arabi-desktop-brstej",
+      "name": "Brstej",
+      "sourceDir": "providers/brstej",
+      "pluginClass": "io.github.snk016.arabidesktop.brstej.eshk.eishkPlugin",
+      "version": 1,
+      "authors": [
+        "Abodabodd"
+      ],
+      "language": "ar",
+      "tvTypes": [
+        "Anime"
+      ],
+      "hostDependencies": [],
+      "upstreamModule": "Bristege"
+    },
+    {
+      "internalName": "3arabi-desktop-carateen",
+      "name": "Carateen",
+      "sourceDir": "providers/carateen",
+      "pluginClass": "io.github.snk016.arabidesktop.carateen.CarateenPlugin",
+      "version": 1,
+      "authors": [
+        "abodabodd"
+      ],
+      "language": "ar",
+      "tvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime",
+        "Cartoon",
+        "Live"
+      ],
+      "hostDependencies": [],
+      "upstreamModule": "Carateen"
+    },
+    {
+      "internalName": "3arabi-desktop-krmzy",
+      "name": "Krmzy",
+      "sourceDir": "providers/krmzy",
+      "pluginClass": "io.github.snk016.arabidesktop.krmzy.Krmzy",
+      "version": 1,
+      "authors": [
+        "Abodabodd"
+      ],
+      "language": "ar",
+      "tvTypes": [
+        "TvSeries",
+        "Movie"
+      ],
+      "hostDependencies": [],
+      "upstreamModule": "Krmzy"
+    },
+    {
+      "internalName": "3arabi-desktop-lodynet",
+      "name": "LodyNet",
+      "sourceDir": "providers/lodynet",
+      "pluginClass": "io.github.snk016.arabidesktop.lodynet.eshk.eishkPlugin",
+      "version": 1,
+      "authors": [
+        "Abodabodd"
+      ],
+      "language": "ar",
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "hostDependencies": [
+        "org.json:json:20251224"
+      ],
+      "upstreamModule": "Lodynet"
+    },
+    {
+      "internalName": "3arabi-desktop-shahidwbas",
+      "name": "ShahidWBas",
+      "sourceDir": "providers/shahidwbas",
+      "pluginClass": "io.github.snk016.arabidesktop.shahidwbas.ShahidWBasPlugin",
+      "version": 1,
+      "authors": [
+        "Abodabodd"
+      ],
+      "language": "ar",
+      "tvTypes": [
+        "TvSeries",
+        "Movie"
+      ],
+      "hostDependencies": [],
+      "upstreamModule": "Shahidwbas"
+    },
+    {
+      "internalName": "3arabi-desktop-tvgarden",
+      "name": "TVgarden (Famelack)",
+      "sourceDir": "providers/tvgarden",
+      "pluginClass": "io.github.snk016.arabidesktop.tvgarden.eishkPlugin",
+      "version": 1,
+      "authors": [
+        "Abodabodd"
+      ],
+      "language": "ar",
+      "tvTypes": [
+        "TvSeries",
+        "Movie",
+        "Live"
+      ],
+      "hostDependencies": [],
+      "upstreamModule": "TVgarden"
+    },
+    {
+      "internalName": "3arabi-desktop-topcinema",
+      "name": "TopCinema",
+      "sourceDir": "providers/topcinema",
+      "pluginClass": "io.github.snk016.arabidesktop.topcinema.eishkPlugin",
+      "version": 1,
+      "authors": [
+        "Abodabodd"
+      ],
+      "language": "ar",
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "hostDependencies": [],
+      "upstreamModule": "Topcinema"
+    },
+    {
+      "internalName": "3arabi-desktop-tuktukcima",
+      "name": "TukTukcima",
+      "sourceDir": "providers/tuktukcima",
+      "pluginClass": "io.github.snk016.arabidesktop.tuktukcima.TukTukHdPlugin",
+      "version": 1,
+      "authors": [
+        "Abodabodd"
+      ],
+      "language": "ar",
+      "tvTypes": [
+        "TvSeries",
+        "Movie"
+      ],
+      "hostDependencies": [],
+      "upstreamModule": "TukTukcima"
+    },
+    {
+      "internalName": "3arabi-desktop-tuniflexblog",
+      "name": "TuniflexBlog",
+      "sourceDir": "providers/tuniflexblog",
+      "pluginClass": "io.github.snk016.arabidesktop.tuniflexblog.ElifNewsPlugin",
+      "version": 1,
+      "authors": [
+        "Abodabodd"
+      ],
+      "language": "ar",
+      "tvTypes": [
+        "TvSeries",
+        "Anime",
+        "Movie"
+      ],
+      "hostDependencies": [],
+      "upstreamModule": "TuniflexBlog"
+    },
+    {
+      "internalName": "3arabi-desktop-dima-toon",
+      "name": "DimaToon",
+      "sourceDir": "providers/dima-toon",
+      "pluginClass": "io.github.snk016.arabidesktop.dima_toon.eshk.eishkPlugin",
+      "version": 1,
+      "authors": [
+        "Abodabodd"
+      ],
+      "language": "ar",
+      "tvTypes": [
+        "TvSeries",
+        "Anime"
+      ],
+      "hostDependencies": [],
+      "upstreamModule": "dima-toon"
+    },
+    {
+      "internalName": "3arabi-desktop-eshek",
+      "name": "Eshek",
+      "sourceDir": "providers/eshek",
+      "pluginClass": "io.github.snk016.arabidesktop.eshek.eseek",
+      "version": 1,
+      "authors": [
+        "Abodabodd"
+      ],
+      "language": "ar",
+      "tvTypes": [
+        "TvSeries",
+        "Movie"
+      ],
+      "hostDependencies": [],
+      "upstreamModule": "eseek"
+    }
+  ]
+}

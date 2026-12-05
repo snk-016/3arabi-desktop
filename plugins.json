@@ -1,0 +1,347 @@
+[
+  {
+    "apiVersion": 1,
+    "name": "3isk",
+    "internalName": "3arabi-desktop-3isk",
+    "version": 1,
+    "authors": [
+      "Abodabodd"
+    ],
+    "status": 1,
+    "language": "ar",
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "description": "JVM adaptation for CloudStream Desktop.",
+    "repositoryUrl": "https://github.com/snk-016/3arabi-desktop",
+    "url": "https://github.com/snk-016/3arabi-desktop/releases/download/providers-v1/3arabi-desktop-3isk-v1.jar",
+    "fileSize": 35857,
+    "fileHash": "sha256-9755a347bc76af06f7efc00f0f2441cce46c66a531e345ec415b80b8a52b36a3"
+  },
+  {
+    "apiVersion": 1,
+    "name": "Aflaam",
+    "internalName": "3arabi-desktop-aflaam",
+    "version": 1,
+    "authors": [
+      "Abodabodd"
+    ],
+    "status": 1,
+    "language": "ar",
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "description": "JVM adaptation for CloudStream Desktop.",
+    "repositoryUrl": "https://github.com/snk-016/3arabi-desktop",
+    "url": "https://github.com/snk-016/3arabi-desktop/releases/download/providers-v1/3arabi-desktop-aflaam-v1.jar",
+    "fileSize": 27004,
+    "fileHash": "sha256-7f1089599f954e4799028d22320ce2ab151aa4ab251876c2fa30b4ae1a39b5e4"
+  },
+  {
+    "apiVersion": 1,
+    "name": "Akwam",
+    "internalName": "3arabi-desktop-akwam",
+    "version": 1,
+    "authors": [
+      "Abodabodd"
+    ],
+    "status": 1,
+    "language": "ar",
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "description": "JVM adaptation for CloudStream Desktop.",
+    "repositoryUrl": "https://github.com/snk-016/3arabi-desktop",
+    "url": "https://github.com/snk-016/3arabi-desktop/releases/download/providers-v1/3arabi-desktop-akwam-v1.jar",
+    "fileSize": 46656,
+    "fileHash": "sha256-d0339c6fd488dc5b1a4501bf852418f192cbc02c377ccfe039bc9e3237586445"
+  },
+  {
+    "apiVersion": 1,
+    "name": "AlooyTV",
+    "internalName": "3arabi-desktop-alooytv",
+    "version": 1,
+    "authors": [
+      "Abodabodd"
+    ],
+    "status": 1,
+    "language": "ar",
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "description": "JVM adaptation for CloudStream Desktop.",
+    "repositoryUrl": "https://github.com/snk-016/3arabi-desktop",
+    "url": "https://github.com/snk-016/3arabi-desktop/releases/download/providers-v1/3arabi-desktop-alooytv-v1.jar",
+    "fileSize": 28194,
+    "fileHash": "sha256-26b7487040fd34b48d70ff03254a6543a8964443697fa663633141547e602973"
+  },
+  {
+    "apiVersion": 1,
+    "name": "Anime3rb",
+    "internalName": "3arabi-desktop-anim3rb",
+    "version": 1,
+    "authors": [
+      "Abodabodd"
+    ],
+    "status": 1,
+    "language": "ar",
+    "tvTypes": [
+      "TvSeries",
+      "Anime"
+    ],
+    "description": "JVM adaptation for CloudStream Desktop.",
+    "repositoryUrl": "https://github.com/snk-016/3arabi-desktop",
+    "url": "https://github.com/snk-016/3arabi-desktop/releases/download/providers-v1/3arabi-desktop-anim3rb-v1.jar",
+    "fileSize": 31063,
+    "fileHash": "sha256-e27d254d31e796f84f7f7e82ea5b47a435417284074024776aa2bb42bba1bdb9"
+  },
+  {
+    "apiVersion": 1,
+    "name": "Asia2TV 2",
+    "internalName": "3arabi-desktop-asia2tv-2",
+    "version": 1,
+    "authors": [
+      "Abodabodd"
+    ],
+    "status": 1,
+    "language": "ar",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "description": "JVM adaptation for CloudStream Desktop.",
+    "repositoryUrl": "https://github.com/snk-016/3arabi-desktop",
+    "url": "https://github.com/snk-016/3arabi-desktop/releases/download/providers-v1/3arabi-desktop-asia2tv-2-v1.jar",
+    "fileSize": 44560,
+    "fileHash": "sha256-6724dfa02ec913aee7f4d62ac6e57c9e838e07d86f70d5b56657afb121a47cee"
+  },
+  {
+    "apiVersion": 1,
+    "name": "Brstej",
+    "internalName": "3arabi-desktop-brstej",
+    "version": 1,
+    "authors": [
+      "Abodabodd"
+    ],
+    "status": 1,
+    "language": "ar",
+    "tvTypes": [
+      "Anime"
+    ],
+    "description": "JVM adaptation for CloudStream Desktop.",
+    "repositoryUrl": "https://github.com/snk-016/3arabi-desktop",
+    "url": "https://github.com/snk-016/3arabi-desktop/releases/download/providers-v1/3arabi-desktop-brstej-v1.jar",
+    "fileSize": 48929,
+    "fileHash": "sha256-e456b0ab18c898e2a72032ccc9ec5c02ba6de5c3c70a2d93ba8a52882532f600"
+  },
+  {
+    "apiVersion": 1,
+    "name": "Carateen",
+    "internalName": "3arabi-desktop-carateen",
+    "version": 1,
+    "authors": [
+      "abodabodd"
+    ],
+    "status": 1,
+    "language": "ar",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Cartoon",
+      "Live"
+    ],
+    "description": "JVM adaptation for CloudStream Desktop.",
+    "repositoryUrl": "https://github.com/snk-016/3arabi-desktop",
+    "url": "https://github.com/snk-016/3arabi-desktop/releases/download/providers-v1/3arabi-desktop-carateen-v1.jar",
+    "fileSize": 43845,
+    "fileHash": "sha256-8dd4a9338059e7eaf299c6debb5136f8ec77d180dac7e6a7efa90a0f579a173e"
+  },
+  {
+    "apiVersion": 1,
+    "name": "DimaToon",
+    "internalName": "3arabi-desktop-dima-toon",
+    "version": 1,
+    "authors": [
+      "Abodabodd"
+    ],
+    "status": 1,
+    "language": "ar",
+    "tvTypes": [
+      "TvSeries",
+      "Anime"
+    ],
+    "description": "JVM adaptation for CloudStream Desktop.",
+    "repositoryUrl": "https://github.com/snk-016/3arabi-desktop",
+    "url": "https://github.com/snk-016/3arabi-desktop/releases/download/providers-v1/3arabi-desktop-dima-toon-v1.jar",
+    "fileSize": 33981,
+    "fileHash": "sha256-321e0a9d460150ccfa97796cf47ef6ae1d42b23ec201ef545ab7a457ea7ec279"
+  },
+  {
+    "apiVersion": 1,
+    "name": "Eshek",
+    "internalName": "3arabi-desktop-eshek",
+    "version": 1,
+    "authors": [
+      "Abodabodd"
+    ],
+    "status": 1,
+    "language": "ar",
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "description": "JVM adaptation for CloudStream Desktop.",
+    "repositoryUrl": "https://github.com/snk-016/3arabi-desktop",
+    "url": "https://github.com/snk-016/3arabi-desktop/releases/download/providers-v1/3arabi-desktop-eshek-v1.jar",
+    "fileSize": 67853,
+    "fileHash": "sha256-b5c7ac30842ba3a94b0a2e0831b619e388158dd17a41acb96ba7458ecd444c7b"
+  },
+  {
+    "apiVersion": 1,
+    "name": "Krmzy",
+    "internalName": "3arabi-desktop-krmzy",
+    "version": 1,
+    "authors": [
+      "Abodabodd"
+    ],
+    "status": 1,
+    "language": "ar",
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "description": "JVM adaptation for CloudStream Desktop.",
+    "repositoryUrl": "https://github.com/snk-016/3arabi-desktop",
+    "url": "https://github.com/snk-016/3arabi-desktop/releases/download/providers-v1/3arabi-desktop-krmzy-v1.jar",
+    "fileSize": 41019,
+    "fileHash": "sha256-05a68856be04c7519b77852448a0c353fe1dcc5a052ba7e72cefb19e1f7f5606"
+  },
+  {
+    "apiVersion": 1,
+    "name": "LodyNet",
+    "internalName": "3arabi-desktop-lodynet",
+    "version": 1,
+    "authors": [
+      "Abodabodd"
+    ],
+    "status": 1,
+    "language": "ar",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "description": "JVM adaptation for CloudStream Desktop.",
+    "repositoryUrl": "https://github.com/snk-016/3arabi-desktop",
+    "url": "https://github.com/snk-016/3arabi-desktop/releases/download/providers-v1/3arabi-desktop-lodynet-v1.jar",
+    "fileSize": 89169,
+    "fileHash": "sha256-8ef38e1898191f8103bf825b6ca374b7a8c120a7b66c5bc805f285d49feaf464"
+  },
+  {
+    "apiVersion": 1,
+    "name": "ShahidWBas",
+    "internalName": "3arabi-desktop-shahidwbas",
+    "version": 1,
+    "authors": [
+      "Abodabodd"
+    ],
+    "status": 1,
+    "language": "ar",
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "description": "JVM adaptation for CloudStream Desktop.",
+    "repositoryUrl": "https://github.com/snk-016/3arabi-desktop",
+    "url": "https://github.com/snk-016/3arabi-desktop/releases/download/providers-v1/3arabi-desktop-shahidwbas-v1.jar",
+    "fileSize": 25057,
+    "fileHash": "sha256-9c1ac7962750bac5e8185c971381cb87ec3be234c11e23d80f0f603ea927c89b"
+  },
+  {
+    "apiVersion": 1,
+    "name": "TopCinema",
+    "internalName": "3arabi-desktop-topcinema",
+    "version": 1,
+    "authors": [
+      "Abodabodd"
+    ],
+    "status": 1,
+    "language": "ar",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "description": "JVM adaptation for CloudStream Desktop.",
+    "repositoryUrl": "https://github.com/snk-016/3arabi-desktop",
+    "url": "https://github.com/snk-016/3arabi-desktop/releases/download/providers-v1/3arabi-desktop-topcinema-v1.jar",
+    "fileSize": 53545,
+    "fileHash": "sha256-9124b721386248cce3c209f0d30bbd570baaeafc01281c7fde2c8f759dd51109"
+  },
+  {
+    "apiVersion": 1,
+    "name": "TukTukcima",
+    "internalName": "3arabi-desktop-tuktukcima",
+    "version": 1,
+    "authors": [
+      "Abodabodd"
+    ],
+    "status": 1,
+    "language": "ar",
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "description": "JVM adaptation for CloudStream Desktop.",
+    "repositoryUrl": "https://github.com/snk-016/3arabi-desktop",
+    "url": "https://github.com/snk-016/3arabi-desktop/releases/download/providers-v1/3arabi-desktop-tuktukcima-v1.jar",
+    "fileSize": 77894,
+    "fileHash": "sha256-80c9cadeb8332e625dcec768191c62cbb09f4ecacecaea057db07310d9e49a18"
+  },
+  {
+    "apiVersion": 1,
+    "name": "TuniflexBlog",
+    "internalName": "3arabi-desktop-tuniflexblog",
+    "version": 1,
+    "authors": [
+      "Abodabodd"
+    ],
+    "status": 1,
+    "language": "ar",
+    "tvTypes": [
+      "TvSeries",
+      "Anime",
+      "Movie"
+    ],
+    "description": "JVM adaptation for CloudStream Desktop.",
+    "repositoryUrl": "https://github.com/snk-016/3arabi-desktop",
+    "url": "https://github.com/snk-016/3arabi-desktop/releases/download/providers-v1/3arabi-desktop-tuniflexblog-v1.jar",
+    "fileSize": 43097,
+    "fileHash": "sha256-61a3575bdbd02e254a479800eb37f25a66986825c01e2b80d0531dfc3d76ecc1"
+  },
+  {
+    "apiVersion": 1,
+    "name": "TVgarden (Famelack)",
+    "internalName": "3arabi-desktop-tvgarden",
+    "version": 1,
+    "authors": [
+      "Abodabodd"
+    ],
+    "status": 1,
+    "language": "ar",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Live"
+    ],
+    "description": "JVM adaptation for CloudStream Desktop.",
+    "repositoryUrl": "https://github.com/snk-016/3arabi-desktop",
+    "url": "https://github.com/snk-016/3arabi-desktop/releases/download/providers-v1/3arabi-desktop-tvgarden-v1.jar",
+    "fileSize": 28213,
+    "fileHash": "sha256-dc6804c5f8ac4650ef6157ba9f2d6ef44ab637ba2a832d32581f94a83a07930b"
+  }
+]

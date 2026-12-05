@@ -1,0 +1,8 @@
+{
+  "name": "3arabi Desktop",
+  "description": "Independent JVM provider repository for CloudStream Desktop",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/snk-016/3arabi-desktop/main/plugins.json"
+  ]
+}
